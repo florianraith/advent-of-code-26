@@ -1,5 +1,5 @@
 def parse (input: String) : List Nat :=
-  input |>.splitOn "\n" |>.filter (· ≠ "") |>.map String.toNat!
+  input.trimAscii.toString |>.splitOn "\n" |>.filter (· ≠ "") |>.map String.toNat!
 
 def part1 (input : List Nat) : Nat :=
   input.head!
